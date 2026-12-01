@@ -31,9 +31,9 @@ more-itertools = ">=11.1.0,<12"
 pixi-diff-to-markdown = { path = "." }
 
 [feature.test.dependencies]
-pytest = ">=9.1.1,<10"
+pytest = ">=9.2.0,<10"
 pytest-cov = ">=7.1.0,<8"
-ty = ">=0.0.91,<0.0.92"
+ty = ">=0.0.108,<0.0.110"
 
 [feature.test.tasks]
 test = "pytest"
@@ -43,7 +43,7 @@ test-write = "pytest --write-results"
 [feature.build.dependencies]
 python-build = ">=1.6.1,<2"
 wheel = ">=0.48.0,<0.49"
-hatchling = ">=1.32.4,<2"
+hatchling = ">=1.33.0,<2"
 
 # twine is not available on win-arm64
 [feature.build.target.unix.dependencies]
@@ -57,19 +57,19 @@ build-wheel = "python -m build --no-isolation ."
 check-wheel = "twine check dist/*"
 
 [feature.lint.dependencies]
-ruff = ">=0.17.2,<0.18"
+ruff = ">=0.17.6,<0.18"
 pre-commit-hooks = ">=6.0.0,<7"
-typos = ">=1.51.1,<2"
+typos = ">=1.52.2,<2"
 lefthook = ">=2.2.1,<3"
-tombi = ">=1.9.5,<2"
-zizmor = ">=1.31.1,<2"
+tombi = ">=1.11.3,<2"
+zizmor = ">=1.33.1,<2"
 
 # prettier is not available on win-arm64
 [feature.lint.target.unix.dependencies]
-prettier = ">=3.9.6,<4"
+prettier = ">=3.10.1,<4"
 
 [feature.lint.target.win-64.dependencies]
-prettier = ">=3.9.6,<4"
+prettier = ">=3.10.1,<4"
 
 [feature.lint.tasks]
 pre-commit-install = "lefthook install"
