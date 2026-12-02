@@ -43,6 +43,15 @@ Example output:
 > [!TIP]
 > The sorting of the tables is done by explicit/implicit, change type and alphabetically.
 
+## Vulnerability fixes
+
+`pixi audit fix --json` prints the same diff, plus the vulnerabilities of the lock file before the fix.
+They are rendered as a table above the dependencies, showing whether each was resolved:
+
+```bash
+pixi audit fix --json --succeed-on-update | pixi exec pixi-diff-to-markdown > diff.md
+```
+
 ## Installation
 
 You can install `pixi-diff-to-markdown` using `pip` or `pixi`.

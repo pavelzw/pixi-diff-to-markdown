@@ -13,6 +13,7 @@ from pixi_diff_to_markdown.markdown import (
     generate_table_line,
 )
 from pixi_diff_to_markdown.settings import MergeDependencies, Settings
+from pixi_diff_to_markdown.vulnerabilities import Vulnerability
 
 UpdatedEnvironments = list[tuple[str, str]]
 
@@ -389,3 +390,5 @@ class Environments(pydantic.RootModel):
 class Diff(pydantic.BaseModel):
     environment: Environments
     version: int
+    # only set by `pixi audit fix --json`
+    vulnerabilities: list[Vulnerability] = []
